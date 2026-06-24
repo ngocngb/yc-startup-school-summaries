@@ -1,0 +1,24 @@
+## B2B Startup Metrics
+
+**One-line thesis:** Build a handful of consistently-defined metrics into your product before launch, make revenue your core B2B metric, and obsess over retention (net dollar retention >100%) and gross margin — never scale a negative-margin business.
+
+**Key insights (3-6):**
+- **Launching without metrics is flying blind.** Tom Blomfield (YC group partner, ex-Monzo founder) has repeatedly seen founders get big Hacker News / Product Hunt launches with hundreds of daily users but no idea whether they're new vs returning, daily vs weekly active — they could be churning everyone instantly and not know. Build basic metrics in before you launch.
+- **Inconsistent or absent metric definitions destroy productivity.** The fix is centralized, written-down definitions everyone agrees on — it matters less whether "active user" means daily, weekly, or 5x/week than that the team stops arguing (the classic marketing "we sent 2,500 leads" vs sales "they weren't qualified" deadlock). Keep definitions consistent over time; switching weekly→monthly active to flatter a number only fools yourself.
+- **Revenue is the key B2B metric; vanity metrics actively mislead.** GMV, gross transaction value, page views, and unique visitors are big numbers that aren't tied to success. A Middle East neobank's GTV grew 50% every two weeks, but they were buying big customers with massive cashback/rebates — revenue was flat for two months and they were fooling themselves. The most impressive founder Tom worked with sent 10 monthly investor updates with a big zero revenue at the top to stay honest.
+- **Retention is the layer cake that becomes unstoppable.** Stack monthly cohorts; if retention flattens (even at a low 20%), each cohort keeps paying and you build layer upon layer — GoCardless after 18 months could go on holiday and revenue held, then grew as customers expanded. If retention decays to zero, you're "filling a leaky bucket" and plateau. A flattening at any level beats high initial retention that goes to zero.
+- **Net dollar retention above 100% means cohorts grow on their own.** Example: 10 customers at $10K MRR = $100K; a year later 2 churned (-$20K) but 3 upsold from $10K to $20K (+$30K) = $110K = 110% NDR. Early-stage B2B SaaS should target 125% (150% great) because you've likely underpriced, you're adding features, and you should be getting better at upselling. Below 100% for enterprise SaaS means something is wrong — fix churn before pouring in more sales/marketing.
+- **Gross margin matters more than ever, and AI costs are real even when hidden.** Gross margin = revenue minus cost of goods sold (per-incremental-customer cost). Old pure SaaS ran 95% margins; AI companies now pay OpenAI/Anthropic per call — free credits just hide that cost and create "a nasty shock" when they run out. Operationally heavy businesses (grocery delivery, heat-pump installs) can be 5-15% margin.
+
+**Actionables (3-7):**
+- Pick 4-5 key metrics (not 30-50) and instrument them before launch; use the simplest analytics you can operate (SQL queries; PostHog from Winter 2020 has a SQL analytics tool on top of any SQL database).
+- Write down and centralize each metric's definition; never quietly change a definition to make a number look better.
+- Make revenue your core metric for most B2B companies; put Revenue, net Burn Rate (monthly costs minus revenue), and Runway (e.g. $1M bank ÷ $100K burn = 10 months) at the top of every investor update — their absence signals something to hide.
+- Graph retention as stacked monthly cohorts (heat map, decay curve, or layer cake) to see whether cohorts stay "fat" or leak out.
+- Target net dollar retention well above 100% — 125%+ for early-stage; if below 100% (especially enterprise), investigate churn by talking to customers rather than buying more top-of-funnel.
+- Account for COGS honestly — include OpenAI/Anthropic credits even when free; for operationally intensive businesses, explore a higher-margin software-only version (e.g. sell your delivery software to other delivery companies instead of running vans).
+- Don't scale negative-margin businesses without a concrete plan to fix them; Monzo lost £30-40/customer for its first ~500K customers but had a plan (in-house tech, new charges, new products) and flipped to +£30-40/customer, now profitable.
+
+**Counterintuitive / commonly-ignored point:** A flat-but-low retention curve (e.g. 20%) is worth more than a high one that decays to zero — flattening at *any* level is what lets the layer cake compound. And "you can't split-test everything": with a few thousand users, button color A/B tests are pointless; reserve experiments for high-stakes calls like $80 vs $200/year pricing, and otherwise get out of the building (Brian from Airbnb still hosts guests in his home).
+
+**Skip-worthy?** No — foundational, concrete, and the worked NDR/cohort math is load-bearing. Signal: 5/5.

@@ -1,0 +1,24 @@
+## How To Start A Dev Tools Company
+
+**One-line thesis:** As a developer building for developers, you are uniquely qualified to build, sell, and market a dev tool yourself — so start now with a narrow runtime product, do things that don't scale, and don't outsource sales or marketing to non-developers.
+
+**Key insights (3-6):**
+- **Runtime ideas beat build-time ideas.** Build-time tools (docs, QA, testing) are mostly "nice to have" and crowded with noise. Runtime ideas (e.g. an API you depend on) are "must have" — if it's down, your customer can't run their product — and usage scales with the customer's growth, aligning incentives (Stripe: customer sells more → Stripe makes more). Spoken by Nicolas Dessaigne, co-founder/CEO of Algolia, now a YC group partner.
+- **You don't need a business co-founder.** 74% of YC dev-tools companies had only technical co-founders, vs. 45% for all other companies. Learning to sell is far easier than learning to speak with a developer. Algolia was founded by two technical co-founders.
+- **The product can be radically minimal if it's 10x better at one tiny thing.** Algolia is now a broad search engine but started as "a glorified autocomplete." The first demo had no API client and no admin UI — just a command line to index content and a simple web page — yet closed a $2,000/month contract.
+- **Open source can be a go-to-market, not just a license.** Must be open source for libraries/frameworks and for anything touching sensitive data (databases, CRM/EHR APIs). Benefits: developer preference, awareness, differentiation ("the open-source X" — PostHog/Amplitude, Supabase/Firebase, Airbyte/Fivetran), and trust. Medplum (open-source EHR) likely shortened enterprise sales cycles by a year or more.
+- **50% of YC companies pivot from their first idea** — true for dev tools too — so waiting for the perfect idea or clinging to the wrong one too long are both mistakes. Just start.
+- **Developers must do support, docs, and marketing.** Engineers doing support can fix a bug and deploy to production in ~20 minutes, blowing customers away, while learning customer pain firsthand. Traditional CMOs with non-developer backgrounds consistently disappoint because they don't understand the persona — and developers hate being marketed to.
+
+**Actionables (3-7):**
+- Choose your tech stack for your own expertise (fastest iteration), never because it's cool/new. Build a quick-and-dirty prototype assuming you'll throw away 90% of the code; your job is to find the valuable 10%, then refactor only that.
+- Launch on Hacker News "Show HN" — the best place for dev tools. Don't market or sell; plainly explain what's new and interesting. Engage every comment, including haters (goal is to win over readers, not the hater — be classy). Relaunch every few months with new things (Ollama and Segment both found their winning idea this way).
+- Do outreach first — nobody knows you yet, so bottom-up inbound won't just appear. Start with your network (ex-colleagues, classmates, friends-of-friends, LinkedIn), and personalize ruthlessly: ask "would I be excited to open this message?"
+- Do things that don't scale (Stripe sat side-by-side coding integrations with customers) for faster learning. Don't hire anyone until you've convinced yourself the idea is right.
+- Pick a monetization path for open source: hosting/cloud, or open-core (enterprise features like SSO, audit logs, disaster recovery, SLAs) — but avoid charging for support/services (bad incentive to make the product complex). Non-open-source: usage-based pricing or good/better/best plans (self-serve → team → CTO/security sales-led).
+- Sell it yourself; wait until ~$1M ARR before your first salesperson, then hire technical people (Algolia called them "product specialists"; PostHog's sales leader is the CTO). Don't build a sales deck — Algolia had none until $10M ARR — just demo. Lean into the technical buyer; Algolia won far more when the buyer was technical.
+- Make documentation a first-class citizen written by developers (Algolia: a feature wasn't "done" until the doc was done; built tooling to auto-insert API keys into copy-pasted code). Find your community (HN, subreddit, Discord) and be helpful, not salesy. Consider quarterly "launch weeks" (Supabase). Have engineers do a monthly "marketing hack" (blog post, meetup talk, a fun build).
+
+**Counterintuitive / commonly-ignored point:** Founders assume they need a non-technical "business" co-founder, a polished sales deck, and a marketing hire — the data and Algolia's experience say the opposite: technical-only teams win, demos beat decks, and developers (not traditional marketers/CMOs/L1 support) should own sales, support, docs, and marketing.
+
+**Skip-worthy?** No — comprehensive, example-rich, and specific to the dev-tools niche with hard numbers. Signal density 5/5.

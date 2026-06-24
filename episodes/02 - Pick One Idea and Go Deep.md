@@ -1,0 +1,19 @@
+## Pick One Idea and Go Deep
+**One-line thesis:** Stop overthinking and hunting for the perfect idea; commit to one, "burn the other boats," and go so deep you could run your customer's business — because going deep is how you find the better idea underneath.
+
+**Key insights (3-6):**
+- **You can't find the perfect idea in the abstract — only by making contact with reality.** Two overthinking failure modes: believing you need the perfect idea before committing, and asking "am I the perfect founder for this?" Second-time founders especially weaponize founder-market-fit against themselves, convincing themselves they need a decade of domain experience. Blake Scholl did adtech at Amazon and Groupon, then built Boom Supersonic into a billion-dollar company — so don't let "am I allowed to work on this" stop you.
+- **Juggling multiple ideas produces bad data.** If you don't go deep on one, you get weak signal and can either talk yourself out of a good idea or convince yourself a bad one is worth continuing. The fix is to go in depth first.
+- **Going deep should feel like wearing a new skin — become an almost unrecognizable version of yourself.** GovDash pivoted at least 5 times, changing company name, emails, website, and mission narrative each time (John literally lost touch because their email kept changing). Their 5th idea — winning government contracts — worked so well they could barely keep up with demand and raised a Series B.
+- **The bar for "deep" is: could you actually run your customer's business?** For voice agents for cleaning services, the question isn't "did you talk to 20 owners" — it's, dropped into a cleaning business tomorrow, would you know its daily crises, whether answering the phone is a top-5 problem, and exactly what they'd pay to never miss a call. Equivalent test: could you teach a class on the problem?
+- **Going deep isn't mainly for validating your starting idea — it's how you find the better idea underneath.** Founders start on surface-level pain; the real opportunities are deeper structural problems. Even if the idea fails you come away with unambiguous customer data, real conviction for a pivot, and often a new idea that actually works.
+
+**Actionables (3-7):**
+- If several ideas look equally attractive, pick one and explicitly foreclose the others: stop working on them, tell customers you've pivoted, change the name/emails/website/internal narrative if needed.
+- Run product and customer learning in a tight simultaneous loop (deep understanding → product delivery → deeper understanding → better delivery) rather than talking to hundreds of customers before writing any code.
+- Pressure-test your idea against three AI-era quality checks: (1) it sits at the edge of what models can do today (barely works now, clearly improves as models improve — know your bottlenecks intimately, since solving one might become the company); (2) it verticalizes / sells an outcome, not software (be the insurer, be the bank — Corgi Insurance even acquired an insurance carrier during their batch to own the full stack); (3) it's the most ambitious version of itself (ambitious and modest ideas cost roughly the same effort, but ambition gives you a moat, talent, and competitor protection).
+- Use the "could I run their business / teach a class on this problem" test as your high-watermark for whether you've gone deep enough.
+
+**Counterintuitive / commonly-ignored point:** The worst failure mode isn't being wrong — it's never deciding: dabbling between ideas and never going deep enough on any one to learn anything. Walking fast in one committed direction generates far more information per unit time than cautious steps in every direction.
+
+**Skip-worthy?** No — tight, framework-driven, strong named examples (GovDash, Corgi, Boom). Signal density 4/5.

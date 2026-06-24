@@ -1,0 +1,24 @@
+## Startup Business Models and Pricing
+**One-line thesis:** Don't reinvent your business model — copy one of the nine proven winners and innovate only on the product — and then charge more than you think you can, because pricing is your fastest learning tool and most startups dramatically undercharge.
+
+**Key insights (3-6):**
+- **There are only ~9 business models behind nearly all billion-dollar companies, and three of them dominate.** SAS, transactional, and marketplaces make up 67% of the YC top 100 (SAS 31%, transactional 22%, marketplaces 14%). Frustrated founders whose businesses won't grow or get funded are often just using an unproven model. Copy a winner instead of inventing one.
+- **Marketplaces are winner-take-all because of network effects.** They're only 14% of the top 100 but create 30% of the value (5 of the top 10: Airbnb, Instacart, DoorDash, OpenSea, Faire). They have a chicken-and-egg problem (you must solve supply and demand simultaneously), but once past the inflection point each new user adds value for everyone — you go to Airbnb because that's where all the inventory is.
+- **Transactional businesses outperform because they sit "as close to the transaction as possible."** They're 22% of the top 100 but 29% of value (Stripe, Coinbase, Brex). Being directly in the flow of funds makes taking a cut easy and makes you critical infrastructure — ripping out Stripe is unthinkable. This was advice the speaker got in his 2010 YC batch. Affiliate businesses are the opposite extreme: too far from the transaction, paid a small commission 30-90 days later.
+- **Recurring revenue (SAS) wins because of compounding and retention — and small retention gaps are lethal.** SAS is 31% of the top 100. With 95% monthly retention, 100 customers becomes 54 by year-end (lose 46%). At 90% monthly retention, just 5 points lower, you end with only 28 — a "life and death" difference for a startup. You can't scale a leaky bucket.
+- **You should charge — failing to is the most common founder mistake — and charging is itself the fastest way to learn.** It reveals whether users will pay (often binary), which segment wants it most, and how much value they perceive. Stripe set 5% per transaction when competitors charged ~3% (nearly double) specifically to test whether one-click signup and great API docs justified the premium, rather than undercutting.
+- **Most startups undercharge, and low price is not a sustainable advantage.** "Cheaper than the big competitor" just lets a richer competitor underprice you below your cost until you die. Pricing implies value: a lower price signals a less valuable product. The segment story is the proof — they went from $120/year to an $18,000/year deal (150x, after the advisor demanded they quote $120,000 or he'd quit), and ultimately sold to Twilio for >$3 billion.
+
+**Actionables (3-7):**
+- Pick ONE business model as an early-stage startup (not multiple); use the linked business-model guide for the metrics and comparable companies for your chosen model.
+- Find the right order of magnitude on price, don't optimize: if you charge $10 and they'd pay $100, fix it; if you charge $10 and they'd pay $15-20, leave it — you're in the ballpark.
+- Price on value, not cost. Avoid Cost-Plus (cost + $10 markup). Ask paying and non-paying users: "What problem were you hoping our product could solve?" — answers cluster into 4 buckets: make more money, reduce costs/save time, move faster, or avoid risk.
+- Incrementally raise prices until you hit pushback; the ideal price is when "customers complain but still pay" / "they have to think about it" and come back a week later saying yes. Instant easy yes = priced too low.
+- To grow revenue fast, raise prices rather than chase more customers — doubling price on 1,000 customers doubles revenue with almost no work. Netflix raises prices repeatedly across 221M subscribers.
+- Raise prices on existing customers painlessly by either grandfathering current customers (raise only for new ones) or giving advance notice while adding value to cover the increase.
+- Keep the pricing page simple — copy GitLab's 3 clear plans, avoid Quicken's 5 buttons and crossed-out prices that add friction and cut conversion.
+- Give a lower price only in exchange for one of four things: your first user/feedback, a recognizable logo (social proof), product lock-in via customer data, or a planned renewal bump in year two.
+
+**Counterintuitive / commonly-ignored point:** Charging a HIGHER price than competitors can win you customers, not lose them — price is one of the few signals buyers have for value, so undercutting can make you look worthless (segment's free users literally said "I hope you'd charge me more than that, otherwise I'm worried about keeping my data with you").
+
+**Skip-worthy?** No — dense, specific, and immediately applicable on both model selection and pricing. Signal density 5/5.
